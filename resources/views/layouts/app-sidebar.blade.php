@@ -516,6 +516,7 @@
                         </svg>
                     </div>
                     <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.stock') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.stock') ? 'active' : '' }}">Overview</a>
                         <a href="{{ route('items.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('items.*') ? 'active' : '' }}">Item</a>
                         <a href="{{ route('item-groups.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('item-groups.*') ? 'active' : '' }}">Item Group</a>
                         <a href="{{ route('warehouses.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('warehouses.*') ? 'active' : '' }}">Warehouse</a>
@@ -540,6 +541,7 @@
                         </svg>
                     </div>
                     <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.selling') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.selling') ? 'active' : '' }}">Overview</a>
                         <a href="{{ route('customers.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('customers.*') ? 'active' : '' }}">Customer</a>
                         <a href="{{ route('quotations.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('quotations.*') ? 'active' : '' }}">Quotation</a>
                         <a href="{{ route('sales-orders.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('sales-orders.*') ? 'active' : '' }}">Sales Order</a>
@@ -564,6 +566,7 @@
                         </svg>
                     </div>
                     <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.buying') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.buying') ? 'active' : '' }}">Overview</a>
                         <a href="{{ route('suppliers.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('suppliers.*') ? 'active' : '' }}">Supplier</a>
                         <a href="{{ route('purchase-orders.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('purchase-orders.*') ? 'active' : '' }}">Purchase Order</a>
                         <a href="{{ route('purchase-invoices.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('purchase-invoices.*') ? 'active' : '' }}">Purchase Invoice</a>
@@ -587,6 +590,7 @@
                         </svg>
                     </div>
                     <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.accounts') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.accounts') ? 'active' : '' }}">Overview</a>
                         <a href="{{ route('accounts.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('accounts.*') ? 'active' : '' }}">Chart of Accounts</a>
                         <a href="{{ route('journal-entry.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('journal-entry.*') ? 'active' : '' }}">Journal Entry</a>
                         <a href="{{ route('payment-entry.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('payment-entry.*') ? 'active' : '' }}">Payment Entry</a>
@@ -635,6 +639,7 @@
                         </svg>
                     </div>
                     <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.hrm') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.hrm') ? 'active' : '' }}">Overview</a>
                         <a href="{{ route('employees.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('employees.*') ? 'active' : '' }}">Employee</a>
                         <a href="{{ route('departments.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('departments.*') ? 'active' : '' }}">Department</a>
                         <a href="{{ route('attendance.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('attendance.*') ? 'active' : '' }}">Attendance</a>
@@ -659,6 +664,7 @@
                         </svg>
                     </div>
                     <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.crm') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.crm') ? 'active' : '' }}">Overview</a>
                         <a href="{{ route('leads.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('leads.*') ? 'active' : '' }}">Lead</a>
                         <a href="{{ route('opportunities.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('opportunities.*') ? 'active' : '' }}">Opportunity</a>
                         <a href="{{ route('campaigns.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('campaigns.*') ? 'active' : '' }}">Campaign</a>
@@ -681,6 +687,7 @@
                         </svg>
                     </div>
                     <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.projects') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.projects') ? 'active' : '' }}">Overview</a>
                         <a href="{{ route('projects.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('projects.*') ? 'active' : '' }}">Project</a>
                         <a href="{{ route('project-tasks.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('project-tasks.*') ? 'active' : '' }}">Task</a>
                         <a href="{{ route('time-logs.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('time-logs.*') ? 'active' : '' }}">Time Log</a>
@@ -703,8 +710,96 @@
                         </svg>
                     </div>
                     <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.website') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.website') ? 'active' : '' }}">Overview</a>
                         <a href="{{ route('web-products.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('web-products.*') ? 'active' : '' }}">Web Product</a>
                         <a href="{{ route('web-orders.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('web-orders.*') ? 'active' : '' }}">Web Order</a>
+                    </div>
+                </div>
+                @endmodule
+
+                @module('pos')
+                <!-- POS Module -->
+                <div class="sidebar-section" x-data="{ open: {{ request()->is('pos*') ? 'true' : 'false' }} }">
+                    <div @click="open = !open" class="module-header flex items-center justify-between px-5 py-2.5 text-slate-400">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                            </svg>
+                            <span class="text-xs font-semibold uppercase tracking-wider">POS</span>
+                        </div>
+                        <svg class="w-4 h-4 transition-transform" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </div>
+                    <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.pos') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.pos') ? 'active' : '' }}">Overview</a>
+                        <a href="{{ route('pos.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('pos.*') ? 'active' : '' }}">POS Invoice</a>
+                    </div>
+                </div>
+                @endmodule
+
+                @module('assets')
+                <!-- Assets Module -->
+                <div class="sidebar-section" x-data="{ open: {{ request()->is('assets*', 'asset-*') ? 'true' : 'false' }} }">
+                    <div @click="open = !open" class="module-header flex items-center justify-between px-5 py-2.5 text-slate-400">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                            </svg>
+                            <span class="text-xs font-semibold uppercase tracking-wider">Assets</span>
+                        </div>
+                        <svg class="w-4 h-4 transition-transform" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </div>
+                    <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.assets') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.assets') ? 'active' : '' }}">Overview</a>
+                        <a href="{{ route('assets.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('assets.*') ? 'active' : '' }}">Asset</a>
+                        <a href="{{ route('asset-categories.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm">Category</a>
+                        <a href="{{ route('asset-maintenance.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm">Maintenance</a>
+                    </div>
+                </div>
+                @endmodule
+
+                @module('support')
+                <!-- Support Module -->
+                <div class="sidebar-section" x-data="{ open: {{ request()->is('support-tickets*', 'tickets*') ? 'true' : 'false' }} }">
+                    <div @click="open = !open" class="module-header flex items-center justify-between px-5 py-2.5 text-slate-400">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+                            </svg>
+                            <span class="text-xs font-semibold uppercase tracking-wider">Support</span>
+                        </div>
+                        <svg class="w-4 h-4 transition-transform" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </div>
+                    <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.support') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.support') ? 'active' : '' }}">Overview</a>
+                        <a href="{{ route('support-tickets.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('support-tickets.*') ? 'active' : '' }}">Support Ticket</a>
+                    </div>
+                </div>
+                @endmodule
+
+                @module('quality')
+                <!-- Quality Module -->
+                <div class="sidebar-section" x-data="{ open: {{ request()->is('quality-*') ? 'true' : 'false' }} }">
+                    <div @click="open = !open" class="module-header flex items-center justify-between px-5 py-2.5 text-slate-400">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span class="text-xs font-semibold uppercase tracking-wider">Quality</span>
+                        </div>
+                        <svg class="w-4 h-4 transition-transform" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </div>
+                    <div class="module-content" :class="{ 'open': open }">
+                        <a href="{{ route('dashboard.quality') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('dashboard.quality') ? 'active' : '' }}">Overview</a>
+                        <a href="{{ route('quality-inspections.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm {{ request()->routeIs('quality-inspections.*') ? 'active' : '' }}">Inspection</a>
+                        <a href="{{ route('quality-parameters.index') }}" class="sidebar-link flex items-center gap-3 pl-12 pr-5 py-2 text-slate-300 text-sm">Parameters</a>
                     </div>
                 </div>
                 @endmodule
@@ -758,8 +853,8 @@
         <div class="flex-1 ml-64">
             <!-- Top Header -->
             <header class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 sticky top-0 z-40">
-                <div class="px-6 py-4 flex justify-between items-center">
-                    <div>
+                <div class="px-6 py-3 flex justify-between items-center gap-4">
+                    <div class="flex-1">
                         <h1 class="text-xl font-semibold text-slate-900 dark:text-white">@yield('page-title', 'Dashboard')</h1>
                         @hasSection('breadcrumb')
                             <nav class="flex items-center gap-2 text-sm text-slate-500 mt-1">
@@ -769,7 +864,96 @@
                             </nav>
                         @endif
                     </div>
-                    <div class="flex items-center gap-4">
+                    
+                    <!-- Global Search -->
+                    <div class="flex-1 max-w-md mx-4" x-data="{ open: false, query: '', results: [], loading: false }" @click.away="open = false">
+                        <div class="relative">
+                            <input 
+                                type="text" 
+                                x-model="query"
+                                @input.debounce.300ms="
+                                    if (query.length > 2) {
+                                        loading = true;
+                                        fetch('/api/search?q=' + encodeURIComponent(query))
+                                            .then(res => res.json())
+                                            .then(data => { results = data; loading = false; open = true; })
+                                            .catch(() => { loading = false; });
+                                    } else {
+                                        results = [];
+                                        open = false;
+                                    }
+                                "
+                                @focus="if (results.length > 0) open = true"
+                                placeholder="Search items, customers, invoices..." 
+                                class="w-full pl-10 pr-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg bg-slate-50 dark:bg-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                            >
+                            <svg class="absolute left-3 top-2.5 w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                            </svg>
+                            <div x-show="loading" class="absolute right-3 top-2.5">
+                                <svg class="animate-spin h-5 w-5 text-blue-500" fill="none" viewBox="0 0 24 24">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                </svg>
+                            </div>
+                            
+                            <!-- Search Results Dropdown -->
+                            <div x-show="open && (results.length > 0 || query.length > 2)" 
+                                 x-transition
+                                 class="absolute top-full left-0 right-0 mt-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-lg max-h-96 overflow-y-auto z-50">
+                                <template x-if="loading">
+                                    <div class="p-4 text-center text-slate-500">Searching...</div>
+                                </template>
+                                <template x-if="!loading && results.length === 0 && query.length > 2">
+                                    <div class="p-4 text-center text-slate-500">No results found</div>
+                                </template>
+                                <template x-if="!loading && results.length > 0">
+                                    <div class="py-2">
+                                        <template x-for="result in results" :key="result.id">
+                                            <a :href="result.url" class="block px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 transition">
+                                                <div class="flex items-center gap-3">
+                                                    <div class="flex-shrink-0 w-8 h-8 rounded bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center">
+                                                        <svg class="w-4 h-4 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" :d="result.icon"/>
+                                                        </svg>
+                                                    </div>
+                                                    <div class="flex-1 min-w-0">
+                                                        <p class="text-sm font-medium text-slate-900 dark:text-white truncate" x-text="result.title"></p>
+                                                        <p class="text-xs text-slate-500 dark:text-slate-400 truncate" x-text="result.subtitle"></p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </template>
+                                    </div>
+                                </template>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center gap-3">
+                        <!-- Notifications -->
+                        <div class="relative" x-data="{ open: false }" @click.away="open = false">
+                            <button @click="open = !open" class="relative p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-lg transition">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+                                    </svg>
+                                <span id="notification-badge" class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full hidden"></span>
+                                </button>
+                            
+                            <!-- Notifications Dropdown -->
+                            <div x-show="open" 
+                                 x-transition
+                                 class="absolute right-0 mt-2 w-80 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-lg z-50 max-h-96 overflow-y-auto">
+                                <div class="p-4 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between">
+                                    <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Notifications</h3>
+                                    <a href="{{ route('notifications.index') }}" class="text-xs text-blue-600 hover:underline">View All</a>
+                                </div>
+                                <div id="notifications-list" class="divide-y divide-slate-200 dark:divide-slate-700">
+                                    <div class="p-4 text-center text-sm text-slate-500">No new notifications</div>
+                                </div>
+                            </div>
+                        </div>
+                        
                         @yield('header-actions')
                     </div>
                 </div>
@@ -849,5 +1033,50 @@
     </script>
     
     @stack('scripts')
+    
+    <!-- Load Notifications -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Load notifications
+        function loadNotifications() {
+            fetch('/api/notifications')
+                .then(res => res.json())
+                .then(data => {
+                    const badge = document.getElementById('notification-badge');
+                    const list = document.getElementById('notifications-list');
+                    
+                    if (data.unread_count > 0) {
+                        badge.classList.remove('hidden');
+                    } else {
+                        badge.classList.add('hidden');
+                    }
+                    
+                    if (data.notifications.length > 0) {
+                        list.innerHTML = data.notifications.map(notif => `
+                            <a href="${notif.action_url || '#'}" class="block p-4 hover:bg-slate-50 dark:hover:bg-slate-700 transition">
+                                <div class="flex items-start gap-3">
+                                    <div class="flex-shrink-0 w-2 h-2 mt-2 bg-blue-500 rounded-full"></div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-sm font-medium text-slate-900 dark:text-white">${notif.title}</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">${notif.message}</p>
+                                        <p class="text-xs text-slate-400 mt-1">${new Date(notif.created_at).toLocaleString()}</p>
+                                    </div>
+                                </div>
+                            </a>
+                        `).join('');
+                    } else {
+                        list.innerHTML = '<div class="p-4 text-center text-sm text-slate-500">No new notifications</div>';
+                    }
+                })
+                .catch(err => console.error('Error loading notifications:', err));
+        }
+        
+        // Load notifications on page load
+        loadNotifications();
+        
+        // Refresh notifications every 30 seconds
+        setInterval(loadNotifications, 30000);
+    });
+    </script>
 </body>
 </html>

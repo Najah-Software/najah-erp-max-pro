@@ -61,6 +61,8 @@ return [
             'manufacturing' => false,
             'assets' => false,
             'website' => false,
+            'support' => false,
+            'quality' => false,
         ],
 
         'professional' => [
@@ -76,6 +78,8 @@ return [
             'manufacturing' => false,
             'assets' => false,
             'website' => false,
+            'support' => false,
+            'quality' => false,
         ],
 
         'enterprise' => [
@@ -91,6 +95,8 @@ return [
             'manufacturing' => true,
             'assets' => true,
             'website' => true,
+            'support' => true,
+            'quality' => true,
         ],
     ],
 
@@ -117,6 +123,8 @@ return [
         'manufacturing' => env('MODULE_MANUFACTURING', false),
         'assets' => env('MODULE_ASSETS', false),
         'website' => env('MODULE_WEBSITE', true),
+        'support' => env('MODULE_SUPPORT', false),
+        'quality' => env('MODULE_QUALITY', false),
     ],
 
     /*
@@ -236,6 +244,24 @@ return [
             'route_prefixes' => ['web-products', 'web-orders', 'web-settings'],
             'dependencies' => ['stock'],
             'color' => '#22c55e',
+        ],
+
+        'support' => [
+            'name' => 'Support / Helpdesk',
+            'description' => 'Customer support tickets and helpdesk management',
+            'icon' => 'lifebuoy',
+            'route_prefixes' => ['support-tickets', 'tickets'],
+            'dependencies' => ['selling'],
+            'color' => '#f97316',
+        ],
+
+        'quality' => [
+            'name' => 'Quality',
+            'description' => 'Quality inspections and parameter management',
+            'icon' => 'check-circle',
+            'route_prefixes' => ['quality-inspections', 'quality-parameters'],
+            'dependencies' => ['stock'],
+            'color' => '#10b981',
         ],
     ],
 

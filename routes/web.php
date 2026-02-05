@@ -34,6 +34,12 @@ use App\Http\Controllers\ProjectTaskController;
 use App\Http\Controllers\TimeLogController;
 use App\Http\Controllers\WebProductController;
 use App\Http\Controllers\WebOrderController;
+use App\Http\Controllers\PosInvoiceController;
+use App\Http\Controllers\AssetController;
+use App\Http\Controllers\SupportTicketController;
+use App\Http\Controllers\QualityInspectionController;
+use App\Http\Controllers\SearchController;
+use App\Http\Controllers\NotificationController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -47,6 +53,55 @@ Route::middleware(['auth'])->group(function () {
     
     // Dashboard
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
+    
+    // Module Dashboards
+    Route::middleware(['module:stock'])->group(function () {
+        Route::get('/dashboard/stock', [DashboardController::class, 'stock'])->name('dashboard.stock');
+    });
+    
+    Route::middleware(['module:selling'])->group(function () {
+        Route::get('/dashboard/selling', [DashboardController::class, 'selling'])->name('dashboard.selling');
+    });
+    
+    Route::middleware(['module:buying'])->group(function () {
+        Route::get('/dashboard/buying', [DashboardController::class, 'buying'])->name('dashboard.buying');
+    });
+    
+    Route::middleware(['module:accounts'])->group(function () {
+        Route::get('/dashboard/accounts', [DashboardController::class, 'accounts'])->name('dashboard.accounts');
+    });
+    
+    Route::middleware(['module:hrm'])->group(function () {
+        Route::get('/dashboard/hrm', [DashboardController::class, 'hrm'])->name('dashboard.hrm');
+    });
+    
+    Route::middleware(['module:crm'])->group(function () {
+        Route::get('/dashboard/crm', [DashboardController::class, 'crm'])->name('dashboard.crm');
+    });
+    
+    Route::middleware(['module:projects'])->group(function () {
+        Route::get('/dashboard/projects', [DashboardController::class, 'projects'])->name('dashboard.projects');
+    });
+    
+    Route::middleware(['module:pos'])->group(function () {
+        Route::get('/dashboard/pos', [DashboardController::class, 'pos'])->name('dashboard.pos');
+    });
+    
+    Route::middleware(['module:assets'])->group(function () {
+        Route::get('/dashboard/assets', [DashboardController::class, 'assets'])->name('dashboard.assets');
+    });
+    
+    Route::middleware(['module:support'])->group(function () {
+        Route::get('/dashboard/support', [DashboardController::class, 'support'])->name('dashboard.support');
+    });
+    
+    Route::middleware(['module:quality'])->group(function () {
+        Route::get('/dashboard/quality', [DashboardController::class, 'quality'])->name('dashboard.quality');
+    });
+    
+    Route::middleware(['module:website'])->group(function () {
+        Route::get('/dashboard/website', [DashboardController::class, 'website'])->name('dashboard.website');
+    });
     
     // Profile routes
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
@@ -166,6 +221,53 @@ Route::middleware(['auth'])->group(function () {
         Route::get('/accounts-payable', [ReportController::class, 'accountsPayable'])->name('accounts-payable');
         Route::get('/stock-balance', [ReportController::class, 'stockBalance'])->name('stock-balance');
     });
+    
+    // =========================================================================
+    // POS MODULE
+    // =========================================================================
+    Route::middleware(['module:pos'])->group(function () {
+        Route::get('/pos', [PosInvoiceController::class, 'index'])->name('pos.index');
+        Route::get('/pos/create', [PosInvoiceController::class, 'create'])->name('pos.create');
+        Route::post('/pos', [PosInvoiceController::class, 'store'])->name('pos.store');
+        Route::get('/pos/{pos_invoice}', [PosInvoiceController::class, 'show'])->name('pos.show');
+        Route::post('/pos/{pos_invoice}/submit', [PosInvoiceController::class, 'submit'])->name('pos.submit');
+    });
+    
+    // =========================================================================
+    // ASSETS MODULE
+    // =========================================================================
+    Route::middleware(['module:assets'])->group(function () {
+        Route::resource('assets', AssetController::class);
+        Route::get('/asset-categories', [AssetController::class, 'categories'])->name('asset-categories.index');
+        Route::get('/asset-maintenance', [AssetController::class, 'maintenance'])->name('asset-maintenance.index');
+    });
+    
+    // =========================================================================
+    // SUPPORT MODULE
+    // =========================================================================
+    Route::middleware(['module:support'])->group(function () {
+        Route::resource('support-tickets', SupportTicketController::class);
+        Route::post('support-tickets/{support_ticket}/assign', [SupportTicketController::class, 'assign'])->name('support-tickets.assign');
+        Route::post('support-tickets/{support_ticket}/resolve', [SupportTicketController::class, 'resolve'])->name('support-tickets.resolve');
+        Route::post('support-tickets/{support_ticket}/close', [SupportTicketController::class, 'close'])->name('support-tickets.close');
+    });
+    
+    // =========================================================================
+    // QUALITY MODULE
+    // =========================================================================
+    Route::middleware(['module:quality'])->group(function () {
+        Route::resource('quality-inspections', QualityInspectionController::class);
+        Route::get('/quality-parameters', [QualityInspectionController::class, 'parameters'])->name('quality-parameters.index');
+    });
+    
+    // =========================================================================
+    // GLOBAL SEARCH & NOTIFICATIONS
+    // =========================================================================
+    Route::get('/api/search', [SearchController::class, 'search'])->name('api.search');
+    Route::get('/notifications', [NotificationController::class, 'index'])->name('notifications.index');
+    Route::post('/notifications/{notification}/read', [NotificationController::class, 'markAsRead'])->name('notifications.read');
+    Route::post('/notifications/read-all', [NotificationController::class, 'markAllAsRead'])->name('notifications.read-all');
+    Route::get('/api/notifications', [NotificationController::class, 'api'])->name('api.notifications');
     
     // =========================================================================
     // API ENDPOINTS FOR AJAX
